@@ -1,0 +1,5 @@
+Hello, this is a new file.
+Writing again.
+This line is appended.
+
+Added using r+ mode.
